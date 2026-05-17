@@ -1,0 +1,13 @@
+{
+  "name": "next-nest-crud",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev":     "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "cd backend  && npm run start:dev",
+    "dev:web": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
